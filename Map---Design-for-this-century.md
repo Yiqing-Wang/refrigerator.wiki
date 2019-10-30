@@ -12,4 +12,4 @@ Main files and functions are written below：
 By downloading and opening Global_Distribution_of_HIV_Infections.html and Global_GDP.html, you can see the final interactive map. 
 Or you can click here for preview: 
 * [Map for HIV deaths](https://rawcdn.githack.com/Yiqing-Wang/refrigerator/91eb1d0df41b158536a77f9b4699b2625c7798a4/20191023_map_timezone/Global_Distribution_of_HIV_Infections.html)
-* [Map for global GCP](https://rawcdn.githack.com/Yiqing-Wang/refrigerator/91eb1d0df41b158536a77f9b4699b2625c7798a4/20191023_map_timezone/Global_GDP.html)
+* [Map for global GDP](https://rawcdn.githack.com/Yiqing-Wang/refrigerator/91eb1d0df41b158536a77f9b4699b2625c7798a4/20191023_map_timezone/Global_GDP.html)
